@@ -1,0 +1,3 @@
+<snmp-config>
+  <definition name="example-device" retry="3" timeout="2000" version="v2c" community="public"/>
+</snmp-config>
